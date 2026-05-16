@@ -1,0 +1,112 @@
+[
+  {
+    "category_id": "CAT-001",
+    "category_name": "Grains & Staples",
+    "products": [
+      { "si_no": "HS001", "name": "Basmati Rice", "quantity": 5, "unit_type": "kg", "price": 550, "mfg_date": "2026-02-10", "expiry_date": "2028-02-10", "stock": 45 },
+      { "si_no": "HS002", "name": "Chakki Atta", "quantity": 5, "unit_type": "kg", "price": 245, "mfg_date": "2026-04-15", "expiry_date": "2026-10-15", "stock": 60 },
+      { "si_no": "HS003", "name": "Toor Dal", "quantity": 1, "unit_type": "kg", "price": 165, "mfg_date": "2026-01-20", "expiry_date": "2026-05-17", "stock": 30 },
+      { "si_no": "HS004", "name": "Moong Dal", "quantity": 1, "unit_type": "kg", "price": 140, "mfg_date": "2026-03-05", "expiry_date": "2027-03-05", "stock": 25 },
+      { "si_no": "HS005", "name": "Kabuli Chana", "quantity": 1, "unit_type": "kg", "price": 130, "mfg_date": "2026-02-28", "expiry_date": "2027-02-28", "stock": 35 }
+    ]
+  },
+  {
+    "category_id": "CAT-002",
+    "category_name": "Dairy & Breakfast",
+    "products": [
+      { "si_no": "HS006", "name": "Fresh Paneer", "quantity": 200, "unit_type": "g", "price": 115, "mfg_date": "2026-05-10", "expiry_date": "2026-05-25", "stock": 40 },
+      { "si_no": "HS007", "name": "Full Cream Milk", "quantity": 1, "unit_type": "L", "price": 66, "mfg_date": "2026-05-11", "expiry_date": "2026-05-13", "stock": 100 },
+      { "si_no": "HS008", "name": "Desi Ghee", "quantity": 500, "unit_type": "ml", "price": 340, "mfg_date": "2026-01-15", "expiry_date": "2026-05-15", "stock": 15 },
+      { "si_no": "HS009", "name": "Thick Poha", "quantity": 1, "unit_type": "kg", "price": 75, "mfg_date": "2026-04-01", "expiry_date": "2026-12-01", "stock": 50 },
+      { "si_no": "HS0010", "name": "Curd/Dahi", "quantity": 500, "unit_type": "g", "price": 50, "mfg_date": "2026-05-10", "expiry_date": "2026-05-18", "stock": 20 }
+    ]
+  },
+  {
+    "category_id": "CAT-003",
+    "category_name": "Spices & Oils",
+    "products": [
+      { "si_no": "HS0011", "name": "Turmeric Powder", "quantity": 200, "unit_type": "g", "price": 55, "mfg_date": "2026-03-01", "expiry_date": "2026-06-01", "stock": 120 },
+      { "si_no": "HS0012", "name": "Garam Masala", "quantity": 100, "unit_type": "g", "price": 85, "mfg_date": "2026-04-10", "expiry_date": "2027-04-10", "stock": 90 },
+      { "si_no": "HS0013", "name": "Mustard Oil", "quantity": 1, "unit_type": "L", "price": 180, "mfg_date": "2026-01-05", "expiry_date": "2027-01-05", "stock": 30 },
+      { "si_no": "HS0014", "name": "Cumin Seeds", "quantity": 100, "unit_type": "g", "price": 70, "mfg_date": "2026-02-15", "expiry_date": "2027-02-15", "stock": 55 },
+      { "si_no": "HS0015", "name": "Sunflower Oil", "quantity": 1, "unit_type": "L", "price": 145, "mfg_date": "2026-03-20", "expiry_date": "2027-03-20", "stock": 60 }
+    ]
+  },
+  {
+    "category_id": "CAT-004",
+    "category_name": "Snacks & Sweets",
+    "products": [
+      { "si_no": "HS0016", "name": "Masala Peanuts", "quantity": 200, "unit_type": "g", "price": 60, "mfg_date": "2026-04-20", "expiry_date": "2026-10-20", "stock": 80 },
+      { "si_no": "HS0017", "name": "Gulab Jamun Mix", "quantity": 200, "unit_type": "g", "price": 110, "mfg_date": "2026-03-15", "expiry_date": "2027-03-15", "stock": 40 },
+      { "si_no": "HS0018", "name": "Aloo Bhujia", "quantity": 500, "unit_type": "g", "price": 150, "mfg_date": "2026-04-05", "expiry_date": "2026-10-05", "stock": 100 },
+      { "si_no": "HS0019", "name": "Roasted Almonds", "quantity": 200, "unit_type": "g", "price": 280, "mfg_date": "2026-05-01", "expiry_date": "2027-05-01", "stock": 20 },
+      { "si_no": "HS0020", "name": "Assorted Biscuits", "quantity": 300, "unit_type": "g", "price": 40, "mfg_date": "2026-05-01", "expiry_date": "2026-11-01", "stock": 150 }
+    ]
+  },
+  {
+    "category_id": "CAT-005",
+    "category_name": "Beverages",
+    "products": [
+      { "si_no": "HS0021", "name": "Instant Coffee", "quantity": 100, "unit_type": "g", "price": 320, "mfg_date": "2026-04-20", "expiry_date": "2028-04-20", "stock": 35 },
+      { "si_no": "HS0022", "name": "Masala Tea Bags", "quantity": 100, "unit_type": "pcs", "price": 250, "mfg_date": "2026-02-15", "expiry_date": "2028-02-15", "stock": 50 },
+      { "si_no": "HS0023", "name": "Mango Drink", "quantity": 1, "unit_type": "L", "price": 110, "mfg_date": "2026-04-10", "expiry_date": "2026-10-10", "stock": 45 },
+      { "si_no": "HS0024", "name": "Mineral Water", "quantity": 1, "unit_type": "L", "price": 20, "mfg_date": "2026-05-01", "expiry_date": "2027-05-01", "stock": 200 },
+      { "si_no": "HS0025", "name": "Green Tea", "quantity": 25, "unit_type": "bags", "price": 160, "mfg_date": "2026-03-10", "expiry_date": "2028-03-10", "stock": 30 }
+    ]
+  },
+  {
+    "category_id": "CAT-006",
+    "category_name": "Frozen Foods",
+    "products": [
+      { "si_no": "HS0026", "name": "Frozen Green Peas", "quantity": 500, "unit_type": "g", "price": 95, "mfg_date": "2026-03-01", "expiry_date": "2027-09-01", "stock": 55 },
+      { "si_no": "HS0027", "name": "Veg Burger Patties", "quantity": 4, "unit_type": "pcs", "price": 220, "mfg_date": "2026-04-15", "expiry_date": "2027-01-15", "stock": 20 },
+      { "si_no": "HS0028", "name": "Frozen Paneer Cubes", "quantity": 200, "unit_type": "g", "price": 130, "mfg_date": "2026-05-01", "expiry_date": "2026-11-01", "stock": 30 },
+      { "si_no": "HS0029", "name": "Frozen Mixed Berries", "quantity": 1, "unit_type": "kg", "price": 650, "mfg_date": "2026-02-20", "expiry_date": "2027-02-20", "stock": 10 },
+      { "si_no": "HS0030", "name": "Frozen Sweet Corn", "quantity": 500, "unit_type": "g", "price": 105, "mfg_date": "2026-03-10", "expiry_date": "2027-03-10", "stock": 40 }
+    ]
+  },
+  {
+    "category_id": "CAT-007",
+    "category_name": "Canned Foods",
+    "products": [
+      { "si_no": "HS0031", "name": "Canned Chickpeas", "quantity": 400, "unit_type": "g", "price": 85, "mfg_date": "2026-01-01", "expiry_date": "2029-01-01", "stock": 100 },
+      { "si_no": "HS0032", "name": "Tomato Puree", "quantity": 500, "unit_type": "g", "price": 65, "mfg_date": "2026-03-15", "expiry_date": "2027-03-15", "stock": 60 },
+      { "si_no": "HS0033", "name": "Instant Noodles", "quantity": 8, "unit_type": "pk", "price": 120, "mfg_date": "2026-04-01", "expiry_date": "2026-12-01", "stock": 200 },
+      { "si_no": "HS0034", "name": "Fruit Jam", "quantity": 500, "unit_type": "g", "price": 180, "mfg_date": "2026-01-10", "expiry_date": "2027-01-10", "stock": 45 },
+      { "si_no": "HS0035", "name": "Vegetable Broth", "quantity": 1, "unit_type": "L", "price": 210, "mfg_date": "2026-04-20", "expiry_date": "2027-04-20", "stock": 15 }
+    ]
+  },
+  {
+    "category_id": "CAT-008",
+    "category_name": "Personal Care",
+    "products": [
+      { "si_no": "HS0036", "name": "Ayurvedic Soap", "quantity": 3, "unit_type": "pcs", "price": 145, "mfg_date": "2026-03-01", "expiry_date": "2029-03-01", "stock": 80 },
+      { "si_no": "HS0037", "name": "Herbal Toothpaste", "quantity": 150, "unit_type": "g", "price": 95, "mfg_date": "2026-02-15", "expiry_date": "2028-02-15", "stock": 120 },
+      { "si_no": "HS0038", "name": "Coconut Hair Oil", "quantity": 200, "unit_type": "ml", "price": 110, "mfg_date": "2026-01-01", "expiry_date": "2029-01-01", "stock": 50 },
+      { "si_no": "HS0039", "name": "Anti-Dandruff Shampoo", "quantity": 400, "unit_type": "ml", "price": 350, "mfg_date": "2026-02-10", "expiry_date": "2029-02-10", "stock": 40 },
+      { "si_no": "HS0040", "name": "Hand Wash Refill", "quantity": 750, "unit_type": "ml", "price": 160, "mfg_date": "2026-05-01", "expiry_date": "2028-05-01", "stock": 70 }
+    ]
+  },
+  {
+    "category_id": "CAT-009",
+    "category_name": "Household",
+    "products": [
+      { "si_no": "HS0041", "name": "Laundry Detergent", "quantity": 1, "unit_type": "kg", "price": 180, "mfg_date": "2026-03-01", "expiry_date": "2028-03-01", "stock": 90 },
+      { "si_no": "HS0042", "name": "Dishwashing Liquid", "quantity": 500, "unit_type": "ml", "price": 115, "mfg_date": "2026-04-15", "expiry_date": "2028-04-15", "stock": 65 },
+      { "si_no": "HS0043", "name": "Floor Cleaner", "quantity": 1, "unit_type": "L", "price": 195, "mfg_date": "2026-02-01", "expiry_date": "2028-02-01", "stock": 45 },
+      { "si_no": "HS0044", "name": "Glass Cleaner Spray", "quantity": 500, "unit_type": "ml", "price": 95, "mfg_date": "2026-01-10", "expiry_date": "2028-01-10", "stock": 25 },
+      { "si_no": "HS0045", "name": "Garbage Bags", "quantity": 30, "unit_type": "pcs", "price": 130, "mfg_date": "2026-05-01", "expiry_date": "2030-01-01", "stock": 150 }
+    ]
+  },
+  {
+    "category_id": "CAT-0010",
+    "category_name": "Fresh Produce",
+    "products": [
+      { "si_no": "HS0046", "name": "Gala Apples", "quantity": 1, "unit_type": "kg", "price": 220, "mfg_date": "2026-05-05", "expiry_date": "2026-05-25", "stock": 60 },
+      { "si_no": "HS0047", "name": "Red Onions", "quantity": 1, "unit_type": "kg", "price": 40, "mfg_date": "2026-05-01", "expiry_date": "2026-06-30", "stock": 200 },
+      { "si_no": "HS0048", "name": "Vine Tomatoes", "quantity": 1, "unit_type": "kg", "price": 60, "mfg_date": "2026-05-09", "expiry_date": "2026-05-16", "stock": 80 },
+      { "si_no": "HS0049", "name": "Baby Spinach", "quantity": 200, "unit_type": "g", "price": 45, "mfg_date": "2026-05-11", "expiry_date": "2026-05-14", "stock": 15 },
+      { "si_no": "HS0050", "name": "Organic Bananas", "quantity": 12, "unit_type": "pcs", "price": 75, "mfg_date": "2026-05-10", "expiry_date": "2026-05-14", "stock": 30 }
+    ]
+  }
+]
